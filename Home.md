@@ -9,10 +9,10 @@ Welcome to the SD_1806 wiki!
 
 - GET
   - ゴミ箱の状態を取得
-    - アクセス URL: ?
+    - アクセス URL: /amount
 - POST
   - 各種設定（ ゴミの種別、曜日）
-    - アクセス URL: ?
+    - アクセス URL: /config
 
 ### 機能
 
